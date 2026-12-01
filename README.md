@@ -7,6 +7,24 @@ This list collects papers that deal with mathematical properties and models conn
 
 ## Papers ordered by year
 
+**[Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers](https://arxiv.org/abs/2611.38475)** - Dixi Wang, Yuan Gao, Rongjie Lai
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{wang2026nonlocalmeanfieldcontrollayerdecoupled,
+      title={Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers}, 
+      author={Dixi Wang and Yuan Gao and Rongjie Lai},
+      year={2026},
+      eprint={2611.38475},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2611.38475}, 
+}
+```
+
+
 **[Equilibrium measures for anisotropic exponential interaction energies with applications to transformers](https://arxiv.org/abs/2611.19518)** - Oleksii Kachaiev, Martin Burger, Samira Kabri, Yury Korolev, Tim Roith
 
 <details>
