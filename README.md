@@ -7,6 +7,24 @@ This list collects papers that deal with mathematical properties and models conn
 
 ## Papers ordered by year
 
+**[From Low-Dimensional Chaos to High-Dimensional Dynamics in Self-Attention Systems](https://arxiv.org/abs/2611.29951)** - J.D. Mireles James
+
+<details>
+<summary>BibTeX</summary>
+
+```bibtex
+@misc{james2026lowdimensionalchaoshighdimensionaldynamics,
+      title={From Low-Dimensional Chaos to High-Dimensional Dynamics in Self-Attention Systems}, 
+      author={J. D. Mireles James},
+      year={2026},
+      eprint={2611.29951},
+      archivePrefix={arXiv},
+      primaryClass={math.DS},
+      url={https://arxiv.org/abs/2611.29951}, 
+}
+```
+</details>
+
 **[Nonlocal Mean-Field Control and Layer-Decoupled Training for Transformers](https://arxiv.org/abs/2611.38475)** - Dixi Wang, Yuan Gao, Rongjie Lai
 
 <details>
@@ -23,7 +41,7 @@ This list collects papers that deal with mathematical properties and models conn
       url={https://arxiv.org/abs/2611.38475}, 
 }
 ```
-
+</details>
 
 **[Equilibrium measures for anisotropic exponential interaction energies with applications to transformers](https://arxiv.org/abs/2611.19518)** - Oleksii Kachaiev, Martin Burger, Samira Kabri, Yury Korolev, Tim Roith
 
